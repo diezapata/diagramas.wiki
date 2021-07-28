@@ -1,0 +1,2 @@
+Welcome to the diagramas wiki!
+https://www.atlassian.com/es/git/tutorials/comparing-workflows/gitflow-workflow#:~:text=El%20flujo%20de%20trabajo%20Gitflow,pr%C3%A1cticas%20de%20implementaci%C3%B3n%20de%20DevOps.&text=El%20flujo%20de%20trabajo%20Gitflow%20define%20un%20modelo%20de%20creaci%C3%B3n,publicaci%C3%B3n%20del%20proyecto%20como%20fundamento.
